@@ -1,10 +1,10 @@
 -- Seed data for ClientFlow
 -- Demo user: demo@clientflow.app / demo123
--- Password hash: $2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lh4S
+-- Password hash: $2a$10$CfjtmjVeFykqe23d80AuZuqW0fG21UwwRmyd6TTcWFJzfN3gtM2si
 
 -- Users
 INSERT INTO users (id, email, name, password_hash, created_at) VALUES
-  ('a1b2c3d4-e5f6-7890-abcd-ef1234567890', 'demo@clientflow.app', 'Demo User', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lh4S', NOW())
+  ('a1b2c3d4-e5f6-7890-abcd-ef1234567890', 'demo@clientflow.app', 'Demo User', '$2a$10$CfjtmjVeFykqe23d80AuZuqW0fG21UwwRmyd6TTcWFJzfN3gtM2si', NOW())
 ON CONFLICT (email) DO NOTHING;
 
 -- Projects
